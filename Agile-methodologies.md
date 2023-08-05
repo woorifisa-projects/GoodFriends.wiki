@@ -61,9 +61,9 @@
 
 ## 참고 자료
 
-- [Visual guide to Agile methodologies for modern product management](https://miro.com/blog/choose-between-agile-lean-scrum-kanban/)
-- [애자일 소프트웨어 개발](https://ko.wikipedia.org/wiki/애자일_소프트웨어_개발)
-- [스크럼(애자일_개발_프로세스)](https://ko.wikipedia.org/wiki/스크럼_(애자일_개발_프로세스))
-- [애자일이 무엇인가요?](https://brunch.co.kr/@insuk/5)
-- [애자일 스크럼 이해하기](https://medium.com/dtevangelist/scrum-dfc6523a3604)
-- [What is Scrum?](https://www.scrum.org/resources/what-scrum-module)
+- [(외국) 기술 블로그: Visual guide to Agile methodologies for modern product management](https://miro.com/blog/choose-between-agile-lean-scrum-kanban/)
+- [위키백과: 애자일 소프트웨어 개발](https://ko.wikipedia.org/wiki/애자일_소프트웨어_개발)
+- [위키백과: 스크럼(애자일_개발_프로세스)](https://ko.wikipedia.org/wiki/스크럼_(애자일_개발_프로세스))
+- [공식문서: What is Scrum?](https://www.scrum.org/resources/what-scrum-module)
+- [기술 블로그: 애자일이 무엇인가요?](https://brunch.co.kr/@insuk/5)
+- [기술 블로그: 애자일 스크럼 이해하기](https://medium.com/dtevangelist/scrum-dfc6523a3604)
