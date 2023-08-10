@@ -5,7 +5,7 @@
 주요 브랜치 - `main`, `develop` <br/>
 서브 브랜치 - `feature`, `release`, `hotfix`
 
-## Develop 브랜치
+## develop 브랜치
 
 1. `Issues`에서 이슈 생성(작업 티켓) + `Milestone`과 연동시킨다. 
 2. `develop`에서 해당 브런치 이슈를 생성한다.
