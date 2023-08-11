@@ -17,7 +17,9 @@
 4. Merge 하기 전에, **코드 리뷰** 진행(협업) -> 반영 사항을 수정하여 추가 commit 후 merge
    * Merge 종류는 `squash and merge`로 한다.
 
-해당 기능 개발의 주요 멤버가 최종 검토해서 Merge한다.
+### Merge 담당자
+
+- 해당 기능 개발의 `주요 담당자`가 최종 검토해서 Merge한다. (`Squash and Merge`)
   - ex) 로그인 & 회원가입: `박현민` / 프로필: `한윤서` / 상품: `복영빈`/ 특화기능: `문준용`
 
 ## develop 브랜치 -> main 브랜치
