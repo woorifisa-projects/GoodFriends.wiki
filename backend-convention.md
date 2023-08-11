@@ -61,6 +61,82 @@
     import java.unit.~~
     ```
     
+# JPA
+
+* 클래스 이름이 MySQL 예약어와 겹치면 매핑되는 테이블 이름은 **복수형**으로 지정한다.
+  - ex) Entity Class 이름 = Member -> `@Table(name = "members")`
+* 엔티티의 no-args constructor 는 protected 로 지정하고, 최상단에 선언
+* `@Column` 어노테이션의 맨 마지막에 nullable 옵션 추가
+* 쿼리 메서드는 [Jpa-Docs-Query-Methods](https://docs.spring.io/spring-data/jpa/docs/2.7.13/reference/html/#repositories.query-methods)를 참고하여 작성한다.
+  - ex) findAllByLastNameLike에서 `LastName`은 변수명을 의미한다.
+
+```java
+@Repository
+public interface OwnerRepository extends CrudRepository<Owner, Long> {
+
+    // SQL에서 LIKE 연산자를 활용한 lastName 검색 기능
+    // 쿼리 메서드 - 메서드의 이름만 규칙에 맞게 작성하면 그에 해당하는 SQL 쿼리가 작성됨
+    List<Owner> findAllByLastNameLike(String lastName);
+}
+```
+
+
+# 테스트
+
+## 공통
+
+* 테스트 메서드명은 한글로 작성한다.
+  * 한글로 작성 시, 테스트 메소드의 `@DisplayName` 어노테이션을 생략한다.
+* (**중요**) given, when, then 주석을 명시적으로 붙인다.
+  * 나누기 곤란한 경우에는 given, when & then과 같이 `&`으로 합쳐서 작성한다.
+```markdown
+// given & when
+// when & then
+// given & when & then
+```
+* 예외 케이스에 대한 테스트 메서드 명은 `~하면 예외가 발생한다.` 같이 통일한다.
+  * 메서드 명을 작성할 때, 띄어쓰는 경우 `_`으로 구분한다.
+```java
+@Test
+void 회원의_email_형식이_맞지_않으면_예외가_발생한다.(final String email) {
+      // given
+      String name = "Moon Junyong";
+      String profileImageUrl = "https://avatars.githubusercontent.com/u/83820185?v=4";
+      Role role = Role.USER;
+
+      // when & then
+      assertThatThrownBy(() -> new Member(email, name, profileImageUrl, role))
+          .isInstanceOf(InvalidMemberException.class)
+          .hasMessage("이메일 형식이 올바르지 않습니다.");
+    }
+}
+```
+* 생성 로직에 대한 테스트 명은 `~ 생성한다.`로 통일한다.
+
+```java
+@Test
+void 회원을_생성한다() {
+    //given
+    String email = "fancy.junyongmoon@gmail.com";
+    String name = "Moon Junyong";
+    String profileImageUrl = "https://avatars.githubusercontent.com/u/83820185?v=4";
+    Role role = Role.USER;
+
+
+    // when & then
+    assertDoesNotThrow(() -> new Member(email, name, profileImageUrl, role));
+}
+```
+
+## 인수 테스트
+
+* **`시나리오` 기반의 문장형 테스트**를 작성한다. [참고자료](https://velog.io/@gudonghee2000/%EC%9D%BD%EA%B8%B0-%EC%A2%8B%EC%9D%80-%ED%85%8C%EC%8A%A4%ED%8A%B8-%EC%BD%94%EB%93%9C%EB%8A%94-%EC%86%8C%EC%84%A4-%EA%B0%99%EC%A7%80-%EC%95%8A%EC%9D%84%EA%B9%8C)
+* 테스트를 위한 Dto 객체는 TestClass의 필드로 선언한다.
+
+## 통합 테스트
+
+* 테스트의 given 데이터를 **문장형 테스트**로 작성한다.
+* 테스트를 위한 Dto 객체는 TestClass의 필드로 선언한다.
 
 # 참고 자료
 
