@@ -10,13 +10,14 @@
 ## 클래스, 인터페이스
 
 - 클래스/인터페이스명은 `Pascal case`로 짓는다.
-  - ex) public class Product( )
+  - ex) public class Product()
 - 어노테이션은 **클래스 혹은 메서드와 가장 관련된 것을 선언부와 가깝게 위치**한다.
 - 클래스 선언부와 필드 사이에 `공백` 하나 추가한다.
 
 ## 변수, 함수(메소드)
 
 - 변수 ,함수(메소드)명은 `Camel case`로 한다.
+  - ex) public saveMember()
 - 임시 변수는 tmp로 통일한다. , ex) String tmp
 - 배열에서 대괄호는 타입 뒤에 선언한다.
   - ex) String[] names;
