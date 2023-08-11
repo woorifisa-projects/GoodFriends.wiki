@@ -1,6 +1,6 @@
-Welcome to the 2023-SUT wiki!
+Welcome to the GoodFriends wiki!
 
-<img width="313" alt="sut-icon" src="https://github.com/woorifisa-projects/2023-SUT/assets/83820185/d94c60bd-1e29-4b81-a9a4-fa70ec88ff10">
+<img width="308" alt="GoodFriends-logo" src="https://github.com/woorifisa-projects/GoodFriends/assets/83820185/327f60ad-ddc5-49c8-9ed2-82da6544e133">
 
 - [HOME](https://github.com/woorifisa-projects/2023-SUT/wiki)
 - [협업 문화](https://github.com/woorifisa-projects/2023-SUT/wiki/협업-문화)
