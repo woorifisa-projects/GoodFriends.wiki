@@ -4,6 +4,5 @@ Welcome to the GoodFriends wiki!
 
 - [HOME](https://github.com/woorifisa-projects/GoodFriends/wiki)
 - [협업 문화](https://github.com/woorifisa-projects/GoodFriends/wiki/협업-문화)
-- [우리팀 스크럼 프로세스](https://github.com/woorifisa-projects/GoodFriends/wiki/Agile-methodologies)
 - [스프린트](https://github.com/woorifisa-projects/GoodFriends/wiki/스프린트-기록)
 - [데일리 스크럼](https://github.com/woorifisa-projects/GoodFriends/wiki/데일리-스크럼-기록)
