@@ -11,3 +11,11 @@
 ## [스프린트](https://github.com/woorifisa-projects/2023-SUT/wiki/스프린트-기록)
 
 ## [데일리 스크럼](https://github.com/woorifisa-projects/2023-SUT/wiki/데일리-스크럼-기록)
+- [23.08.02](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.02)
+- [23.08.03](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.03)
+- [23.08.07](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.07)
+- [23.08.08](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.08)
+- [23.08.09](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.09)
+- [23.08.10](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.10)
+- [23.08.11](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.11)
+- [23.08.12](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.12)
