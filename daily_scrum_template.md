@@ -8,20 +8,21 @@
 ## 오늘 할일
 
 [공통]
-- 
+- task1
+- task2
 
 [준용]
-- 
-- 
+- task1
+- task2
 
 [현민]
-- 
-- 
+- task1
+- task2
 
 [영빈]
-- 
-- 
+- task1
+- task2
 
 [윤서]
-- 
-- 
+- task1
+- task2
