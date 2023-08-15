@@ -1,4 +1,5 @@
 ## [HOME](https://github.com/woorifisa-projects/2023-SUT/wiki)
+- [굿프렌즈 기술 블로그 🌎](https://goodfriends-team.tistory.com/)
 
 ## [협업 문화](https://github.com/woorifisa-projects/2023-SUT/wiki/협업-문화)
 - [팀 문화](https://github.com/woorifisa-projects/GoodFriends/wiki/Team‐Culture)
@@ -22,3 +23,5 @@
 - [23.08.10](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.10)
 - [23.08.11](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.11)
 - [23.08.12](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.12)
+- [23.08.14](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.14)
+- [23.08.15](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.15)
