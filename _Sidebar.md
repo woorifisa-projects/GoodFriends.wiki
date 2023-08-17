@@ -8,7 +8,7 @@
 - [Git Flow 전략](https://github.com/woorifisa-projects/GoodFriends/wiki/git-flow)
 - [브랜치 & 커밋 컨벤션](https://github.com/woorifisa-projects/GoodFriends/wiki/convention-rule)
 - [기술 스택 및 협업 툴](https://github.com/woorifisa-projects/GoodFriends/wiki/기술-스택-및-협업-툴)
-- [우리팀 스크럼 프로세스](https://github.com/woorifisa-projects/GoodFriends/wiki/Agile-methodologies)
+- [Agile 기반 Scrum 프로세스](https://github.com/woorifisa-projects/GoodFriends/wiki/Agile-methodologies)
 
 ## [스프린트](https://github.com/woorifisa-projects/GoodFriends/wiki/스프린트-기록)
 - [스프린트 1](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-1)
@@ -25,3 +25,6 @@
 - [23.08.12](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.12)
 - [23.08.14](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.14)
 - [23.08.15](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.15)
+- [23.08.16](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.16)
+- [23.08.17](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.17)
+- [23.08.18](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.18)
