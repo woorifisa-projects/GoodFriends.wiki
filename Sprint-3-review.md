@@ -1,4 +1,4 @@
-# Sprint 2 Review
+# Sprint 3 Review
 
 > K.P.T 회고를 작성해서 보다 나은 프로젝트를 해나아가 봅시다!
 
