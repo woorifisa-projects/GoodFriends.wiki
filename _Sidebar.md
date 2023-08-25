@@ -14,6 +14,7 @@
 ## [스프린트](https://github.com/woorifisa-projects/GoodFriends/wiki/스프린트-기록)
 - [스프린트 1](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-1)
 - [스프린트 2](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-2)
+- [스프린트 2 리뷰](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-2-review)
 - [스프린트 3](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-3)
 
 ## [데일리 스크럼](https://github.com/woorifisa-projects/GoodFriends/wiki/데일리-스크럼-기록)
@@ -31,3 +32,7 @@
 - [23.08.17](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.17)
 - [23.08.18](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.18)
 - [23.08.21](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.21)
+- [23.08.22](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.22)
+- [23.08.23](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.23)
+- [23.08.24](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.24)
+- [23.08.25](https://github.com/woorifisa-projects/GoodFriends/wiki/23.08.25)
