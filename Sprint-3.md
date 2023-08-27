@@ -27,3 +27,6 @@
 - [x] AWS S3 ↔ SpringBoot 연동
 - [x] Jenkins의 Single branch Pipeline을 통해 개발 환경에 CI/CD를 적용한다.
 - [x] Jenkins에서 `Generic Webhook Trigger`설정해서 PR 라벨로 Jenkins Build 유발을 구분하는 걸 적용한다.
+
+### ETC
+- [x] 스프린트 3 회고록 작성한다.
