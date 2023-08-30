@@ -14,7 +14,7 @@ Controller 클래스 위에 `@RequestMapping(/api/{테이블명 복수형})` 추
 
 # 사용자
 
-## 인증
+## 인증/인가 API
 
 > AuthController 클래스 위에 `@RequestMapping("/api/auth")` 추가한다.
 
