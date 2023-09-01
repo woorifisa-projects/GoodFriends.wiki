@@ -24,3 +24,32 @@
 - [3] main에 배포할 작업 내역과 관련해서 release 노트를 작성합니다. (main 기준)
 - [4] 상용 환경에 main 브랜치로 배포하여 기능 동작을 확인합니다. (FE 배포 방법, BE 배포 방법)
   - 기능 동작 확인하는 과정 중에 버그가 발생한다면, hotfix 브랜치를 생성하여 버그를 수정한 뒤 main에 PR&merge 합니다.
+
+# Isses & PR 작성 가이드
+
+## Issue
+
+`제목`은 해당 기능에 대해서 명확하게 `~다`로 작성해 주세요.
+
+ex) [프로필] 본인의 프로필 정보를 등록 및 수정 기능을 구현한다.
+
+Assignees: 해당 이슈를 처리하는 작업자
+Label: 관련 라벨
+Project: GoodFriends
+Milestone: 해당 스프린트 주기
+
+![](https://github.com/woorifisa-projects/GoodFriends/assets/83820185/e29e7517-8b91-4577-87f1-c53a62d2a8c9)
+
+## Pull Request
+
+`제목`은 해당 기능에 대한 작업 내용을 작성해 주세요.
+
+ex) Feature/167(프로필 정보를 수정하는 기능 구현)
+
+Reviewers: 코드 리뷰 해주는 사람
+Assignees: 해당 PR를 처리한 작업자
+Label: 관련 라벨
+Project: GoodFriends
+Milestone: 해당 스프린트 주기
+
+![](https://github.com/woorifisa-projects/GoodFriends/assets/83820185/d18c5f4b-8ba9-423c-a540-2a3c21eac363)
