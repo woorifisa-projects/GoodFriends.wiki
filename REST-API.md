@@ -50,7 +50,7 @@ Controller 클래스 위에 `@RequestMapping(/api/{테이블명 복수형})` 추
 
 상품을 카테고리별로 조회하는 경우: @GetMapping `/view/category?procuductCategory={productCategory}`
 
-상품을 제목으로 검색하는 경우: @GetMapping `/view/search?keyword={keyword}`
+상품을 제목으로 검색하는 경우: @GetMapping `/view/search?productCategory={productCategory}&keyword={keyword}`
 
 기존 상품을 상세 조회하는 경우: @GetMapping `/view/{userId}`
 
@@ -78,7 +78,7 @@ Controller 클래스 위에 `@RequestMapping(/api/{테이블명 복수형})` 추
 
 상품을 전체 조회하는 경우: @GetMapping `/products/view`
 
-상품을 제목으로 검색하는 경우: @GetMapping `/view/search?keyword={keyword}`
+상품을 제목으로 검색하는 경우: @GetMapping `/view/search?productCategory={productCategory}&keyword={keyword}`
 
 상품을 상세 조회하는 경우: @GetMapping `/products/view/{productId}`
 
