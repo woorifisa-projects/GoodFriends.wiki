@@ -56,6 +56,10 @@ Controller 클래스 위에 `@RequestMapping(/api/{테이블명 복수형})` 추
 
 상품을 삭제하는 경우: @DeleteMapping `/remove/{productId}`
 
+상품을 카테고리별로 조회하는 경우: @GetMapping `/view/{productCategory}`
+
+상품을 제목으로 검색하는 경우: @GetMapping `/search?keyword=`
+
 ## 주문 API
 
 > OrderController 클래스 위에 `@RequestMapping(/api/orders)` 추가한다.
