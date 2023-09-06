@@ -85,3 +85,5 @@ Controller 클래스 위에 `@RequestMapping(/api/{테이블명 복수형})` 추
 상품을 수정하는 경우: @PutMapping `/products/edit/{productId}`
 
 상품을 삭제하는 경우: @DeleteMapping `/products/remove/{productId}`
+
+상품을 제목으로 검색하는 경우: @GetMapping `/search?keyword=`
