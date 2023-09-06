@@ -48,7 +48,7 @@ Controller 클래스 위에 `@RequestMapping(/api/{테이블명 복수형})` 추
 
 기존 상품을 전체 조회하는 경우: @GetMapping `/view`
 
-상품을 카테고리별로 조회하는 경우: @GetMapping `/view/{productCategory}`
+상품을 카테고리별로 조회하는 경우: @GetMapping `/view/category/{productCategory}`
 
 상품을 제목으로 검색하는 경우: @GetMapping `/search?keyword=`
 
