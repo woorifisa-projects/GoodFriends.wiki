@@ -1,4 +1,4 @@
-## 기술 문서
+# Table of Contents
 
 - [Git Flow 전략](https://github.com/woorifisa-projects/GoodFriends/wiki/git-flow)
 - [브랜치 & 커밋 컨벤션](https://github.com/woorifisa-projects/GoodFriends/wiki/convention-rule)
