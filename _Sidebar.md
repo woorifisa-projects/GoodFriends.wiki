@@ -1,7 +1,7 @@
 ## [HOME](https://github.com/woorifisa-projects/GoodFriends/wiki)
 - [굿프렌즈 기술 블로그 🌎](https://goodfriends-team.tistory.com/)
 
-## 기술 문서
+## [기술 문서](https://github.com/woorifisa-projects/GoodFriends/wiki/tech-docs)
 - [Git Flow 전략](https://github.com/woorifisa-projects/GoodFriends/wiki/git-flow)
 - [브랜치 & 커밋 컨벤션](https://github.com/woorifisa-projects/GoodFriends/wiki/convention-rule)
 - [백엔드 컨벤션](https://github.com/woorifisa-projects/GoodFriends/wiki/backend-convention)
