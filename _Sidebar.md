@@ -1,5 +1,5 @@
 ## [HOME](https://github.com/woorifisa-projects/GoodFriends/wiki)
-- [굿프렌즈 기술 블로그 🌎](https://goodfriends-team.tistory.com/)
+- [굿프렌즈 기술 블로그 ✍🏻](https://goodfriends-team.tistory.com/)
 
 ## [기술 문서](https://github.com/woorifisa-projects/GoodFriends/wiki/tech-docs)
 - [Git Flow 전략](https://github.com/woorifisa-projects/GoodFriends/wiki/git-flow)
