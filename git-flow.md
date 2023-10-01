@@ -1,5 +1,7 @@
 # 굿프렌즈팀의 Git-flow 전략
 
+> 자세한 내용을 보고 싶으시다면, [여기](https://goodfriends-team.tistory.com/2)를 클릭해 주세요! 😊
+
 주요 브랜치 - `main`, `develop` <br/>
 서브 브랜치 - `feature`, `hotfix`
 
