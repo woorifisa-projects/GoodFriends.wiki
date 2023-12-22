@@ -16,5 +16,12 @@
 - [Agile 기반 Scrum 프로세스](https://github.com/woorifisa-projects/GoodFriends/wiki/Agile-methodologies)
 
 ## [스프린트](https://github.com/woorifisa-projects/GoodFriends/wiki/스프린트-기록)
+- [스프린트 1](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-1)
+- [스프린트 2](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-2)
+- [스프린트 3](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-3)
+- [스프린트 4](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-4)
+- [스프린트 5](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-5)
+- [스프린트 6](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-6)
+- [스프린트 7](https://github.com/woorifisa-projects/GoodFriends/wiki/Sprint-7)
 
 ## [데일리 스크럼](https://github.com/woorifisa-projects/GoodFriends/wiki/데일리-스크럼-기록)
