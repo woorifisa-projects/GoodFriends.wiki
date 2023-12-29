@@ -4,4 +4,4 @@
 
 [ERD 링크](https://www.erdcloud.com/d/jWjTtWG8wQHidnQx4)
 
-![굿프렌즈 ERD_2023_12_22](https://github.com/woorifisa-projects/GoodFriends/assets/83820185/5e54a5b9-7e6c-45c5-9aa1-023823265b5a)
+![굿프렌즈 ERD(공유)](https://github.com/woorifisa-projects/GoodFriends/assets/83820185/7d15527b-838b-43fc-b521-54197ff59d58)
